@@ -4,7 +4,7 @@
 [Hier soll eine Kurzbeschreibung des Projekts erfolgen.]
 
 ### Gruppenmitglieder
-Qiliang Yu 
+Qiliang Yu      
 [Vorname Name]  
 [Vorname Name]  
 [Vorname Name]  
