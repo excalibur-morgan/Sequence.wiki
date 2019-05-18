@@ -1,10 +1,10 @@
-﻿# [Projektname]
+# [Projektname]
 
 ### Kurzbeschreibung des Projekts
 [Hier soll eine Kurzbeschreibung des Projekts erfolgen.]
 
 ### Gruppenmitglieder
-[Vorname Name]  
+Qiliang Yu 
 [Vorname Name]  
 [Vorname Name]  
 [Vorname Name]  
